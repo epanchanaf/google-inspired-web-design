@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google-inspired Web Design"
+  short_description: "Diseña interfaces web inspiradas en Google y Material 3"
+  default_prompt: "Usa $google-inspired-web-design para adaptar el diseño de esta página conservando su contenido y funciones."
